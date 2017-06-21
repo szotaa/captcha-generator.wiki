@@ -24,7 +24,7 @@ CaptchaGenerator jest programem służącym do generowania kodów CAPTCHA (Compl
 
 3. [**2. Plik CaptchaGenerator.exe**](https://github.com/szotaa/captcha-generator/wiki/CaptchaGenerator.c)
 
-# Funckje
+# Funkcje
 
 
 * Generowanie czarno-białych kodów captcha o długości od 1 do 10 cyfr o różnym poziomie rozmycia
