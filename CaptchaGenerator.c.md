@@ -55,3 +55,10 @@ Funkcja na początku alokuje dynamicznie pamiec dla tabilicy temp tymczasowo prz
 Nastepnie tworzone jest rozmycie. Generowane sa dwie liczby z zakresu <0, 6399> i te pozycje w tablicy zamieniane sa miejscami. To działanie wykonywane jest tyle razy ile okresla argument messValue. Im wieksza liczba tym wieksze rozmycie bo tym wiecej zamienimy miejscami pixel czarny z bielym (pixel z liczby z pixelem z tła). Poniewaz funckja rand() nie generuje liczb wiekszych niz ~32000 zastosowałem obejscie za kazdym razem dodajac do wygenerowanej liczby j * 6400 gdzie j to pozycja obecnie rozmywanej liczby.
 
 Nastepnie funkcja tworzy dwuwymiarowa tablice output o wymiarach 80 na 80 * numberOfDigits gdzie przepisuje wartosci z tablicy temp ktora potem jest zwalniana. Output jest zwracany i funkcja konczy swe działanie.
+
+
+**Funckja _void writeBMP(unsigned char **pixel_array, int height, int width)_** zapisuje tablice pixel_array do pliku bmp pamietajac o zapisaniu nagłówka wg nastepującego schematu:
+
+![](https://upload.wikimedia.org/wikipedia/commons/c/c4/BMPfileFormat.png)
+
+Uzywalem zmiennych typu uint32_t itp. aby miec pewnosc co do ich sizeof() wymaganych wg powyzszego schematu. Następnie zapisalem tablice pixeli otrzymana jako argument pixel_array w kolejnosci od lewego dolnego rogu do prawego górnego rogu, kolumna po kolumnie. Nastepnie plik jest zapisywany jako temp.bmp skad dalej obsluguje go java.
