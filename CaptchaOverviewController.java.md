@@ -23,7 +23,7 @@
 Metoda _private void initialize()_ jest wywoływana przez JVM bezposrednio po załadowaniu CaptchaOverview.fxml i sprawdza czy plik .exe znajduje sie w tym samym katalogu co plik .jar. Jesli nie przerywa dzialanie programu wyswietlajac błąd.
 
 
-Metoda _private void handleGenerate()_ jest wywoływana gdy uzytkownik wcisnie przycisk Generate. Pobiera ona wybrane wartosci i wywoluje metode_ BmpGenerator.buildOutput(String, String)_ uwzywajac pobranych wartosci jako argumentow. Wynik przypisuje do pola response (wynikiem jest wygenerowany kod captcha w postaci String'a - niezbedne do pozniejszej weryfikacji czy uzytkownik poprawnie przepisal kod. Po wiecej informacji zajrzyj do opisu klasu BmpGenerator.java )
+Metoda _private void handleGenerate()_ jest wywoływana gdy uzytkownik wcisnie przycisk Generate. Pobiera ona wybrane wartosci i wywoluje metode _BmpGenerator.buildOutput(String, String)_ uwzywajac pobranych wartosci jako argumentow. Wynik przypisuje do pola response (wynikiem jest wygenerowany kod captcha w postaci String'a - niezbedne do pozniejszej weryfikacji czy uzytkownik poprawnie przepisal kod. Po wiecej informacji zajrzyj do opisu klasu BmpGenerator.java )
 i wyswietla obrazek wygenerowany przez .exe.
 
 Metoda _private void handleSave()_ jest wywoływana gdy uzytkownik wcisnie przycisk Save i służy do zapisywania wygenerowanych obrazków. Zapisuje je w postaci kodCaptcha_captcha.bmp. Metoda przred zapisem sprawdza czy plik o danej nazwie istnieje, jesli tak pyta sie czy nadpisac jesli nie zapisuje uzytkownika informujac go o miejscu zapisu i nazwie pliku.
