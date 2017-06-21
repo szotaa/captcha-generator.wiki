@@ -22,7 +22,11 @@ CaptchaGenerator jest programem służącym do generowania kodów CAPTCHA (Compl
 
    **View (pliki fxml):**
 
-3. [**2. Plik CaptchaGenerator.exe**](https://github.com/szotaa/captcha-generator/wiki/CaptchaGenerator.c)
+   2e. [CaptchaOverview.fxml](https://github.com/szotaa/captcha-generator/wiki/CaptchaOverview.fxml)
+
+   2d. [RootLayout.fxml](https://github.com/szotaa/captcha-generator/wiki/RootLayout.fxml)
+
+3. [**Plik CaptchaGenerator.exe**](https://github.com/szotaa/captcha-generator/wiki/CaptchaGenerator.c)
 
 # Funkcje
 
