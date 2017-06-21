@@ -26,6 +26,19 @@ Na pasku akcji znajduje się lista App w ktorej znajdziemy następujące pola:
    Konczy działanie programu.
 
 
+Plik .jar umozliwia debugowanie programu, aby to uczynic nalezy go uruchomic z wiersza polecen tak aby bylo widac wydruki z konsoli z metody "System.out.println()" Rekomendowana metoda to utworzenie pliku .bat z nastepującymi poleceniami w srodku:
+
+
+
+_java -jar %~dp0CaptchaGenerator.jar %*_
+
+_pause_
+
+
+
+i uruchomienie go w tym samym katalogu co plik CaptchaGenerator.jar
+
+
 ### 2. CaptchaGenerator.exe
 
 Jest to "silnik" programu, generuje on bitmapy o parametrach przekazanych przez argumenty i zwraca wygenerowany kod w postaci łańcucha znaków ( tak aby umożliwic późniejszą weryfikacje czy użytkownik przepisał poprawnie ).
