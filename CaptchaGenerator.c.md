@@ -12,9 +12,6 @@
 
 Funkcja _unsigned char** generateCaptchaPixelArray(int numberOfDigits, int messValue)_ generuje tablice kolorów pixeli. Zawiera ona 10 predefiniowanych tablic o 6400 elementach zawierajacych warosci koloru red pixeli z obrazów o wymiarach 80x80px. Kazda tablica zawiera pixele obrazów przedstawiajacaych graficznie liczby 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Tablice zostały wygenerowane przy uzyciu nastepującego "mini-programu" napisanego w javie:
 
-`public class GetData
-{
-
     public static void main(String[] args)
     {
         ArrayList<Integer> redList = new ArrayList<>();
@@ -49,8 +46,7 @@ Funkcja _unsigned char** generateCaptchaPixelArray(int numberOfDigits, int messV
         }
         System.out.print("};\n" + num);
     }
-}
-`
+
 
 Drukuje on je w konsoli (przez co program nawet nigdy nie wyszedl poza IDE bo nie bylo takiej potrzeby) skąd metodą kopiuj wklej (pamietajac o usunieciu ostatniego niepotrzebnego przecinka) przenioslem je do C.
 
